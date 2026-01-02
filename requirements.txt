@@ -3,5 +3,4 @@ pandas
 openpyxl
 python-dotenv
 pywin32
-playwright
 PyYAML
