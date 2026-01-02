@@ -1,0 +1,8 @@
+Hello {name},
+
+This is to invite you to our RPJD Technical Report Writing & NSE Corporate Membership Seminar.
+
+Please confirm your availability.
+
+Regards,
+RPJD Committee

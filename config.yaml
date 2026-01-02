@@ -1,0 +1,20 @@
+paths:
+  contacts_excel: "./contacts.xlsx"
+  template_file: "./templates/seminar.txt"
+  default_flyer: "./flyers/Happy_New_Year_Flyer.jpg"
+  storage_state: "./storage/whatsapp.json"
+  log_csv: "./logs/send_log.csv"
+  failure_screenshots_dir: "./logs/screenshots"
+
+run:
+  headless: false
+  slow_mo_ms: 60
+
+limits:
+  delay_seconds: 4
+  jitter_seconds: 3
+  max_per_minute: 10
+
+template_vars:
+  date: "Saturday, 10 January 2026"
+  time: "10:00 AM"
